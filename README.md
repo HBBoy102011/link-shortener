@@ -7,10 +7,9 @@
 Учебный backend-проект для портфолио: FastAPI, PostgreSQL, SQLAlchemy + Alembic, JWT, Redis,
 pytest, Docker и GitHub Actions.
 
-**Живая демонстрация:** <https://link-shortener-5oz9.onrender.com> · **Swagger:** [/docs](https://link-shortener-5oz9.onrender.com/docs)
-
-> Бесплатный инстанс Render засыпает после 15 минут простоя: первый запрос может
-> занять до минуты, дальше сервис отвечает быстро.
+> Публичная демонстрация на Render сейчас недоступна: бесплатный инстанс остановлен.
+> Запустите сервис локально (см. **Быстрый старт: Docker** ниже) или разверните свой
+> по кнопке **Deploy to Render**.
 
 ![Дашборд со списком ссылок](docs/dashboard.png)
 
@@ -356,12 +355,6 @@ black --check .
    стартом и слушает `$PORT` (по умолчанию 8000).
 4. За прокси включите `TRUSTED_PROXY=true`, чтобы статистика видела реальные IP.
 5. Для Fly.io/Railway достаточно `Dockerfile`; для VPS — `docker compose up -d`.
-
-Публичная демонстрация:
-
-> **Demo:** <https://link-shortener-5oz9.onrender.com>
-> **Swagger:** <https://link-shortener-5oz9.onrender.com/docs>
-> **Health:** <https://link-shortener-5oz9.onrender.com/api/health>
 
 ## Ограничения и следующие шаги
 
